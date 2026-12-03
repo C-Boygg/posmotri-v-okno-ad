@@ -12,6 +12,7 @@
   </head>
   <body class="page">
     <main class="content">
+      <!-- В левой колонке находятся плеер и форма поиска видео. -->
       <section class="result">
         <div class="result__video-container">
           <video src="" controls class="result__video" poster=""></video>
@@ -32,6 +33,7 @@
           <fieldset class="search-form__fieldset">
             <h2 class="search-form__fieldset-title">Время суток</h2>
             <div class="search-form__checkbox-list">
+              <!-- Во всех вариантах input хранит состояние, а соседний span рисует квадрат. -->
               <label class="search-form__label">
                 <input
                   type="checkbox"
@@ -69,19 +71,20 @@
           </button>
         </form>
       </section>
+      <!-- В правой колонке находятся заголовок и прокручиваемая выдача. -->
       <section class="content__details">
         <h1 class="title">
           <span class="content__accent">По-</span><br />смотри<br />в окно
         </h1>
         <div class="content__list-container">
           <ul class="content__list">
-            <!-- ЗДЕСЬ ОКАЖУТСЯ ТЕМПЛЕЙТЫ КАРТОЧЕК -->
+            <!-- Скрипт добавляет сюда карточки после ответа сервера. -->
           </ul>
         </div>
       </section>
     </main>
 
-    <!-- ТЕМПЛЕЙТЫ -->
+    <!-- Содержимое template скрыто, пока скрипт не скопирует его на страницу. -->
 
     <template class="preloader-template">
       <div class="preloader">

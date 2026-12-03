@@ -1,3 +1,4 @@
+/* Индикатор загрузки перекрывает ближайший позиционированный контейнер целиком. */
 .preloader {
   position: absolute;
   inset: 0;
@@ -22,6 +23,7 @@
   animation: focusfade 2.8s infinite;
 }
 
+/* Разные задержки запуска создают эффект движения от квадрата к квадрату. */
 .preloader-chasing-squares .square:nth-child(2) {
   animation-delay: 0.7s;
 }

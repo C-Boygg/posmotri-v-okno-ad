@@ -30,6 +30,7 @@ html {
   font-weight: 400;
 }
 
+/* Выравниваем колонку с плеером и колонку с выдачей по нижнему краю. */
 .content {
   display: flex;
   align-items: flex-end;
@@ -41,11 +42,12 @@ html {
 .content__details {
   display: flex;
   flex-direction: column;
-  align-self: stretch; /* Растягивает блок по высоте */
-  flex-grow: 1; /* Занимает свободное место */
+  align-self: stretch;
+  flex-grow: 1;
   gap: 30px;
 }
 
+/* Высота списка ограничена, поэтому дополнительные карточки можно прокрутить. */
 .content__list-container {
   display: flex;
   flex-direction: column;
@@ -71,6 +73,7 @@ html {
    color: #ffff;
 }
 
+/* Длинное название города обрезается до одной строки, описание — до двух. */
 .content__video-card-title {
   max-width: 200px;
   font-family: Oswald, sans-serif;
@@ -122,7 +125,7 @@ html {
 .search-form__label {
   display: flex;
   align-items: center;
-  width: fit-content; /* подбирает ширину под содержимое в пределах доступного пространства */
+  width: fit-content;
   gap: 5px;
 }
 
@@ -169,6 +172,7 @@ html {
   opacity: 0;
 }
 
+/* Селектор + находит квадрат сразу после отмеченного чекбокса и показывает заливку. */
 .search-form__checkbox:checked
 + .search-form__pseudo-checkbox::after {
   opacity: 1;
@@ -180,6 +184,7 @@ html {
   text-decoration: underline;
 }
 
+/* :has выводит рамку вокруг всей подписи при фокусе на скрытом чекбоксе с клавиатуры. */
 .search-form__label:has(
   .search-form__checkbox:focus-visible
 ) {
@@ -239,6 +244,7 @@ html {
   padding-inline: 3px;
 }
 
+/* min-width: 0 позволяет текстовому блоку сжиматься рядом с картинкой. */
 .content__video-card-description-container {
   display: flex;
   flex-direction: column;
@@ -247,12 +253,14 @@ html {
   gap: 6px;
 }
 
+/* Индикатор загрузки и сообщение об ошибке позиционируются внутри плеера. */
 .result__video-container {
   width: 711px;
   height: 386px;
   position: relative;
 }
 
+/* Видео заполняет плеер с сохранением пропорций. Лишнее обрезается по краям. */
 .result__video {
   width: 100%;
   height: 100%;
@@ -286,7 +294,7 @@ ol {
   list-style: none;
 }
 
-/* Кастомный скроллбар */
+/* Оформление полосы прокрутки списка в браузерах с поддержкой ::-webkit-scrollbar. */
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
 }
@@ -299,6 +307,7 @@ ol {
   background-color: #D9D9D9;
 }
 
+/* Скрываем штатный вид чекбоксов и подпись города. Они остаются доступны скринридерам. */
 .visually-hidden {
   position: absolute;
   inline-size: 1px;
