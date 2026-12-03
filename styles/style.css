@@ -58,6 +58,11 @@ html {
   position: relative;
 }
 
+/* Пока индикатор загрузки находится в списке, прокрутка результатов заблокирована. */
+.content__list-container:has(> .preloader) {
+  overflow: clip;
+}
+
 .content__list {
   display: flex;
   flex-direction: column;
